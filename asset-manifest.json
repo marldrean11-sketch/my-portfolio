@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/my-portfolio/static/css/main.4910796e.chunk.css",
-    "main.js": "/my-portfolio/static/js/main.d8880448.chunk.js",
-    "main.js.map": "/my-portfolio/static/js/main.d8880448.chunk.js.map",
+    "main.css": "/my-portfolio/static/css/main.765cb34e.chunk.css",
+    "main.js": "/my-portfolio/static/js/main.de9ce960.chunk.js",
+    "main.js.map": "/my-portfolio/static/js/main.de9ce960.chunk.js.map",
     "runtime-main.js": "/my-portfolio/static/js/runtime-main.1576c951.js",
     "runtime-main.js.map": "/my-portfolio/static/js/runtime-main.1576c951.js.map",
     "static/js/2.ee46f4fe.chunk.js": "/my-portfolio/static/js/2.ee46f4fe.chunk.js",
     "static/js/2.ee46f4fe.chunk.js.map": "/my-portfolio/static/js/2.ee46f4fe.chunk.js.map",
     "index.html": "/my-portfolio/index.html",
-    "precache-manifest.9353fe09c4fd01d4ff190b51323e0eed.js": "/my-portfolio/precache-manifest.9353fe09c4fd01d4ff190b51323e0eed.js",
+    "precache-manifest.a0eebfe558e861ebbf04ceb9f6db8df2.js": "/my-portfolio/precache-manifest.a0eebfe558e861ebbf04ceb9f6db8df2.js",
     "service-worker.js": "/my-portfolio/service-worker.js",
-    "static/css/main.4910796e.chunk.css.map": "/my-portfolio/static/css/main.4910796e.chunk.css.map",
+    "static/css/main.765cb34e.chunk.css.map": "/my-portfolio/static/css/main.765cb34e.chunk.css.map",
     "static/media/index.css": "/my-portfolio/static/media/Montserrat-Regular.ee653992.ttf",
     "static/media/address_image.svg": "/my-portfolio/static/media/address_image.16559172.svg",
     "static/media/animated_ashutosh.png": "/my-portfolio/static/media/animated_ashutosh.eaf02c2d.png",
@@ -54,7 +54,7 @@
   "entrypoints": [
     "static/js/runtime-main.1576c951.js",
     "static/js/2.ee46f4fe.chunk.js",
-    "static/css/main.4910796e.chunk.css",
-    "static/js/main.d8880448.chunk.js"
+    "static/css/main.765cb34e.chunk.css",
+    "static/js/main.de9ce960.chunk.js"
   ]
 }
