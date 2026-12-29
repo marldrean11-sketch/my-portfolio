@@ -26,6 +26,19 @@ check("features the three selected flagship projects", () => {
   }
 });
 
+check("features the Agentic Coding Lab", () => {
+  assert.ok(html.includes("The Agentic Coding Lab"), "missing lab title");
+  assert.ok(
+    html.includes("assets/images/projects/agentic-coding-lab.png"),
+    "missing lab image",
+  );
+  assert.ok(
+    html.includes("https://marldrean11-sketch.github.io/agentic-coding-lab/"),
+    "missing live lab link",
+  );
+  assert.match(html, /alt="[^"]*Agentic Coding Lab[^"]*"/i);
+});
+
 check("contains working project source or demo links", () => {
   for (const href of [
     "https://bilmagic-pack-and-ship.vercel.app/",
@@ -69,8 +82,9 @@ check(
       "assets/images/projects/github-profile.jpg",
       "assets/images/projects/bilmagic-warehouse.webp",
       "assets/images/projects/caphy-icon.png",
-      "assets/images/projects/refon-home.png",
-    ];
+            "assets/images/projects/refon-home.png",
+            "assets/images/projects/agentic-coding-lab.png",
+          ];
     for (const imagePath of imagePaths) {
       assert.ok(
         fs.existsSync(path.join(root, imagePath)),
